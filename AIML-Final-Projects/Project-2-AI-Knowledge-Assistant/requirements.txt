@@ -1,0 +1,44 @@
+# Project 2 - AI Knowledge Assistant
+# Core NLP
+wikipedia-api>=0.6.0
+wikipedia>=1.4.0
+
+# Text Processing
+nltk>=3.8.0
+regex>=2023.0
+
+# Embeddings
+sentence-transformers>=2.2.0
+
+# Vector Databases
+faiss-cpu>=1.7.0
+chromadb>=0.4.0
+
+# LLM Integration
+openai>=1.0.0
+transformers>=4.30.0
+torch>=2.0.0
+
+# Evaluation & Metrics
+rouge-score>=0.1.2
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+
+# Streamlit
+streamlit>=1.28.0
+
+# Utilities
+tqdm>=4.65.0
+python-dotenv>=1.0.0
+
+# Jupyter
+jupyter>=1.0.0
+ipykernel>=6.0.0
+nbformat>=5.0.0

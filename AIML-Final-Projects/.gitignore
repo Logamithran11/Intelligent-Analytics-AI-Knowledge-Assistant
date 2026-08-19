@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables / secrets
+.env
+.env.local
+.env.*.local
+*.key
+secrets/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Data (large files - keep raw data, ignore processed)
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+
+# Models (generated during training)
+Project-1-Ecommerce-Customer-Analytics/models/*.pkl
+Project-1-Ecommerce-Customer-Analytics/models/*.joblib
+Project-2-AI-Knowledge-Assistant/models/*.pkl
+Project-2-AI-Knowledge-Assistant/models/*.joblib
+
+# Vector databases (generated during indexing)
+Project-2-AI-Knowledge-Assistant/data/chroma_db/
+Project-2-AI-Knowledge-Assistant/data/faiss_index/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Logs
+*.log
+
+# Kaggle
+kaggle.json
